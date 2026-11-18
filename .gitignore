@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+assistant_settings.json
+speech-models/
+
+# Python
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Ambientes e configurações locais
+.env
+.env.*
+!.env.example
+local-profile/
+
+# Modelos e runtimes de IA
+models/
+ollama-runtime/
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
